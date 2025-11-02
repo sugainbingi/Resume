@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me - Sugain</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Sugain</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contact-page">
+        <section class="contact-intro">
+            <h1>Get in Touch</h1>
+            <p>Feel free to reach out for collaborations, opportunities, or just to say hello!</p>
+        </section>
+
+        <section class="contact-content">
+            <div class="contact-info-box">
+                <h2>Contact Information</h2>
+                <div class="info-item">
+                    <strong>📧 Email:</strong>
+                    <p>sugainbingi@email.com</p>
+                </div>
+                <div class="info-item">
+                    <strong>📱 Phone:</strong>
+                    <p>+91 93452 53137</p>
+                </div>
+                <div class="info-item">
+                    <strong>📍 Location:</strong>
+                    <p>Bengaluru, India</p>
+                </div>
+                <div class="info-item">
+                    <strong>🔗 Social:</strong>
+                    <p>
+                        <a href="https://linkedin.com/in/sugain" target="_blank">LinkedIn</a> | 
+                        <a href="https://github.com/sugainbingi" target="_blank">GitHub</a>
+                    </p>
+                </div>
+            </div>
+
+            <div class="contact-form-box">
+                <h2>Send Me a Message</h2>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Name *</label>
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        <span class="error-message" id="nameError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+                        <span class="error-message" id="emailError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject *</label>
+                        <input type="text" id="subject" name="subject" placeholder="Subject of your message" required>
+                        <span class="error-message" id="subjectError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" rows="6" placeholder="Your message here..." required></textarea>
+                        <span class="error-message" id="messageError"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+                <div id="formSuccess" class="success-message"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Sugain. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
